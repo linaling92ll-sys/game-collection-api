@@ -4,6 +4,9 @@ Game Collection API är ett REST API som används för att hantera en personlig 
 API:et gör det möjligt att lägga till, hämta, uppdatera och ta bort spel. Informationen sparas i en MongoDB-databas.
 Projektet är utvecklat med Node.js och Hapi.js. Mongoose används för att kommunicera med databasen och Joi används för att validera datan som kommer in.
 
+## Video demonstration
+[Demonstration](https://youtu.be/PGb0kR5oiCw)
+
 ## Tekniker
 - Node.js
 - Hapi.js
