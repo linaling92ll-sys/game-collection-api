@@ -3,8 +3,8 @@ const connectDB = require('./database');
 const Hapi = require('@hapi/hapi');
 
 const server = Hapi.server({
-    port:3000,
-    host: 'localhost',
+    port: process.env.PORT || 3000,
+    host: '0.0.0.0',
      routes: {
         cors: {
             origin: ['http://localhost:5173']
