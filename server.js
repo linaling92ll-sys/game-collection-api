@@ -9,7 +9,7 @@ const server = Hapi.server({
         cors: {
             origin: [
                 'http://localhost:5173',
-                'https://spelsamling.netlify.app/'
+                'https://spelsamling.netlify.app'
             ]
         }
      }
